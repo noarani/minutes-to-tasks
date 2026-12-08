@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Minutes to Tasks</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #172b4d; max-width: 760px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  h1 { font-size: 1.75rem; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .updated { color: #5e6c84; margin-top: 0; }
+  ul { padding-left: 1.4rem; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Minutes to Tasks</h1>
+<p class="updated">Last updated: December 8, 2026</p>
+
+<p>Minutes to Tasks is a Forge app for Atlassian Cloud. It runs entirely inside Atlassian's infrastructure.</p>
+
+<h2>What the app does</h2>
+<p>The app reads the content of a Confluence page only when a user explicitly runs it on that page. It extracts incomplete action items, and — only after the user confirms in the preview — creates Jira issues in the project the user selects. It then writes a summary table of the created issues back onto the same Confluence page.</p>
+
+<h2>Data the app accesses</h2>
+<ul>
+  <li>The content of the Confluence page where the user runs the app (task text, @mentions used as assignees, and due-date markup).</li>
+  <li>The Jira project key the user selects as the destination.</li>
+</ul>
+
+<h2>Data the app stores</h2>
+<ul>
+  <li>A fingerprint of each processed item (page, text, assignee, due date) is stored using Forge storage within the Atlassian site, solely to prevent duplicate issue creation when the app is run again on the same page.</li>
+  <li>The app does not store page content outside Atlassian, and it does not maintain any external database.</li>
+</ul>
+
+<h2>Data the app does not collect</h2>
+<ul>
+  <li>The app does not send data to any external server, third-party service, or AI/LLM provider.</li>
+  <li>The app does not use analytics, tracking, or advertising.</li>
+  <li>The app does not sell or share data with third parties.</li>
+</ul>
+
+<h2>Data retention and deletion</h2>
+<p>Fingerprints remain while the app is installed, so duplicate prevention keeps working. Uninstalling the app removes its Forge storage data in accordance with Atlassian's Forge platform behavior.</p>
+
+<h2>Contact</h2>
+<p>For questions about this policy or the app, contact the developer via the support contact listed on the Atlassian Marketplace listing.</p>
+</body>
+</html>
